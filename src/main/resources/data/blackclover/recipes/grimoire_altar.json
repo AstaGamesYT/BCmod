@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    " L ",
+    "SSS"
+  ],
+  "key": {
+    "C": {
+      "item": "blackclover:mana_crystal"
+    },
+    "L": {
+      "item": "minecraft:lectern"
+    },
+    "S": {
+      "item": "minecraft:stone_bricks"
+    }
+  },
+  "result": {
+    "item": "blackclover:grimoire_altar",
+    "count": 1
+  }
+}

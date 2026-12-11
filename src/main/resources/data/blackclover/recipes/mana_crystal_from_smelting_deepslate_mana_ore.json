@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "blackclover:deepslate_mana_ore"
+  },
+  "result": "blackclover:mana_crystal",
+  "experience": 1.0,
+  "cookingtime": 200
+}

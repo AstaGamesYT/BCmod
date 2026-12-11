@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "blackclover:mana_crystal"
+    },
+    {
+      "item": "blackclover:mana_crystal"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "result": {
+    "item": "blackclover:mana_potion",
+    "count": 1
+  }
+}

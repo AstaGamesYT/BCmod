@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W W",
+    "WCW",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:black_wool"
+    },
+    "C": {
+      "item": "blackclover:mana_crystal"
+    }
+  },
+  "result": {
+    "item": "blackclover:black_bull_robe",
+    "count": 1
+  }
+}

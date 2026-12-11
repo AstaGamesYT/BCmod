@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  C",
+    " K ",
+    "S  "
+  ],
+  "key": {
+    "C": {
+      "item": "blackclover:mana_crystal"
+    },
+    "K": {
+      "item": "minecraft:coal_block"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "blackclover:yami_katana",
+    "count": 1
+  }
+}

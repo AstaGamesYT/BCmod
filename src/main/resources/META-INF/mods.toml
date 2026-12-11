@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="blackclover"
+version="1.0.0"
+displayName="Black Clover Mod"
+authors="modbc"
+description='''
+Grimórios, magias, mana, espadas demoníacas e a Torre do Grimório, inspirados em Black Clover.
+Fan-made, sem afiliação oficial com a obra.
+'''
+
+[[dependencies.blackclover]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.blackclover]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
